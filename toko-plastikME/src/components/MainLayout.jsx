@@ -6,7 +6,7 @@ function MainLayout() {
     <>
       <Navbar bg="dark" variant="dark" expand="md">
         <Container>
-          <Navbar.Brand as={Link} to="/">Toko Plastik</Navbar.Brand>
+          <Navbar.Brand as={Link} to="/">Toko Plastik Mama Elisa</Navbar.Brand>
           <Navbar.Toggle aria-controls="menu" />
           <Navbar.Collapse id="menu">
             <Nav className="ms-auto">
